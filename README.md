@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This is the previous Blurt.**
+>
+> This repository is the original Blurt: an open-source markdown publishing queue
+> (drop a file in `queue/`, it publishes to your platforms). It is no longer under
+> active development, and the code below still does exactly what it says.
+>
+> **Blurt today is a different product.** It reads your git commits and drafts
+> build-in-public posts you approve, published to Bluesky — <https://blurt.sh>
+
 <p align="center">
   <h1 align="center">Blurt</h1>
   <p align="center">Own your social publishing. Write markdown, publish everywhere.</p>
